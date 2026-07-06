@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009884771642",
+    "project_id": "deen-connect-4c8c9",
+    "storage_bucket": "deen-connect-4c8c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009884771642:android:1b2440a25d678c436d4c03",
+        "android_client_info": {
+          "package_name": "com.example.deen_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-gIOJyAaj6tg3MMtkBRgKeGlzENsxmsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
